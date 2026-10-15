@@ -1,0 +1,8 @@
+.venv/
+mlflow.db
+mlartifacts/
+__pycache__/
+data/prepare/
+models/
+reports/*.png
+reports/mesures.json
