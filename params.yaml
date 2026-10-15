@@ -6,4 +6,3 @@ entrainement:
   max_depth: 12        # profondeur maximale
 validation:
   seuil_f1: 0.82       # sous ce seuil, le modele est refuse
-mkdir -p /c/dvcstore
