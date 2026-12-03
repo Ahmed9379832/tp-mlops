@@ -1,0 +1,19 @@
+# Environnement tp-mlops (versions reprises de l'ancien .venv)
+mlflow==3.17.2
+dvc
+prefect==3.9.0
+scikit-learn==1.9.1
+pandas==3.1.0
+numpy==2.4.6
+pyyaml==6.0.3
+joblib==1.6.0
+matplotlib==3.11.2
+skops==0.16.0
+requests==2.34.2
+fastapi>=0.139,<0.151
+uvicorn==0.54.0
+flask==3.1.3
+flask-cors==6.0.5
+flaml==2.7.0
+lightgbm==4.7.0
+sqlalchemy>=2.0,<2.1
