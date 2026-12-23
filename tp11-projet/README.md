@@ -26,6 +26,7 @@ Le modele (api/models/model.pkl) n'est pas dans Git (.gitignore de tp-mlops). Le
 ## Applications web (depuis ce dossier)
     python -m flask --app web_flask/app run --port 5000        # modele dans le site
     cd web_django                                              # appelle l'API
+    $env:API_KEY = "cle-app-mobile-tp11"                      # meme cle que dans api/.env (obligatoire)
     python manage.py migrate
     python manage.py createsuperuser
     python manage.py runserver 8080
