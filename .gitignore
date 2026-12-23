@@ -6,3 +6,12 @@ data/prepare/
 models/
 reports/*.png
 reports/mesures.json
+# fichiers locaux
+*.tar
+*.tmp
+*.bak*
+.pytest_cache/
+.env
+# notes de travail et supports du cours (non publies)
+CONTEXTE_*.md
+docs/
