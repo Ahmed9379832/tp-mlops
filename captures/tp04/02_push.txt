@@ -1,0 +1,4 @@
+(C:\dvcstore avait disparu du poste : recree et rempli depuis le cache DVC)
+PS> python -m dvc push --all-tags --all-branches
+6 files pushed
+

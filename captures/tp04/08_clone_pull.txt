@@ -1,0 +1,16 @@
+=== clone : le CSV n'est pas la
+transactions.csv.dvc
+transactions_fuite.csv
+PS> python -m dvc pull
+A       data\prepare\
+A       data\transactions.csv
+A       models\model.pkl
+5 files fetched and 4 files added
+
+total 185
+drwxr-xr-x 1 x1 197121     0 Dec 23 11:27 prepare
+-rw-r--r-- 1 x1 197121 86374 Dec 23 11:27 transactions.csv
+-rw-r--r-- 1 x1 197121   102 Dec 23 11:27 transactions.csv.dvc
+-rw-r--r-- 1 x1 197121 96389 Dec 23 11:27 transactions_fuite.csv
+md5 du clone  : 21e203794a21e494f757ce4d886c6265
+md5 du poste  : 21e203794a21e494f757ce4d886c6265

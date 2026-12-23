@@ -1,0 +1,30 @@
+PS> python -m dvc exp show --only-changed --drop Created --md
+| Experiment               | f1     | precision   | recall   | entrainement.n_estimators   | entrainement.max_depth   | models\model.pkl                 | src\entrainer.py                 | src\evaluer.py                   | src\preparer.py                  |
+|--------------------------|--------|-------------|----------|-----------------------------|--------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|
+| workspace                | 0.8593 | 0.876       | 0.8433   | 600                         | 20                       | 7a918c34f06618ec345d3123cc718c36 | f0cbe07eaa7b07697b601721e6f29887 | 88c9847f6bac25c5d4b81845309b67db | f2560c56384106a5a9199843d40028d1 |
+| master                   | 0.8636 | 0.8769      | 0.8507   | 300                         | 12                       | 295fbcf005c686e996bf5f7fea41741a | d78724171cc2322f5c112a77a014e9ca | e521fa39d5b5e938b480aef15cc0f538 | 6a653c7ddeb7015448a16618ce44ee78 |
+| ├── d25eff2 [duple-yawl] | 0.8593 | 0.876       | 0.8433   | 600                         | 20                       | 7a918c34f06618ec345d3123cc718c36 | f0cbe07eaa7b07697b601721e6f29887 | 88c9847f6bac25c5d4b81845309b67db | f2560c56384106a5a9199843d40028d1 |
+| ├── c12130d [tacit-tods] | 0.8626 | 0.8828      | 0.8433   | 300                         | 16                       | 662bd22259b041fab24c8096815f7f21 | f0cbe07eaa7b07697b601721e6f29887 | 88c9847f6bac25c5d4b81845309b67db | f2560c56384106a5a9199843d40028d1 |
+| └── 74f7474 [socko-debt] | 0.8594 | 0.9016      | 0.8209   | 300                         | 8                        | 552c854f5d01fb9c6de4a33db2fd3cf1 | f0cbe07eaa7b07697b601721e6f29887 | 88c9847f6bac25c5d4b81845309b67db | f2560c56384106a5a9199843d40028d1 |
+
+
+PS> python -m dvc exp show --only-changed --csv
+Experiment,rev,typ,Created,f1,precision,recall,entrainement.n_estimators,entrainement.max_depth,models\model.pkl,src\entrainer.py,src\evaluer.py,src\preparer.py
+,workspace,baseline,,0.8593,0.876,0.8433,600,20,7a918c34f06618ec345d3123cc718c36,f0cbe07eaa7b07697b601721e6f29887,88c9847f6bac25c5d4b81845309b67db,f2560c56384106a5a9199843d40028d1
+,master,baseline,2026-12-23T09:05:17,0.8636,0.8769,0.8507,300,12,295fbcf005c686e996bf5f7fea41741a,d78724171cc2322f5c112a77a014e9ca,e521fa39d5b5e938b480aef15cc0f538,6a653c7ddeb7015448a16618ce44ee78
+duple-yawl,d25eff2,branch_commit,2026-12-23T11:28:46,0.8593,0.876,0.8433,600,20,7a918c34f06618ec345d3123cc718c36,f0cbe07eaa7b07697b601721e6f29887,88c9847f6bac25c5d4b81845309b67db,f2560c56384106a5a9199843d40028d1
+tacit-tods,c12130d,branch_commit,2026-12-23T11:28:29,0.8626,0.8828,0.8433,300,16,662bd22259b041fab24c8096815f7f21,f0cbe07eaa7b07697b601721e6f29887,88c9847f6bac25c5d4b81845309b67db,f2560c56384106a5a9199843d40028d1
+socko-debt,74f7474,branch_base,2026-12-23T11:28:13,0.8594,0.9016,0.8209,300,8,552c854f5d01fb9c6de4a33db2fd3cf1,f0cbe07eaa7b07697b601721e6f29887,88c9847f6bac25c5d4b81845309b67db,f2560c56384106a5a9199843d40028d1
+
+PS> python -m dvc metrics diff HEAD
+Path                  Metric     HEAD    workspace    Change
+reports\metrics.json  f1         0.8636  0.8593       -0.0043
+reports\metrics.json  precision  0.8769  0.876        -0.0009
+reports\metrics.json  recall     0.8507  0.8433       -0.0074
+
+PS> git status --short
+ M dvc.lock
+ M params.yaml
+ M reports/confusion.png
+ M reports/metrics.json
+

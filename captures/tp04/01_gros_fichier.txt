@@ -1,0 +1,6 @@
+(fait dans un clone jetable)
+.git avant : 28 Mo
+data/gros.csv ecrit : 2000000 lignes
+gros.csv : 32.9 Mo
+.git apres le commit : 41 Mo
+.git apres suppression : 41 Mo

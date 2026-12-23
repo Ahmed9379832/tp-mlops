@@ -1,0 +1,19 @@
+PS> git tag -n
+v1              fix: params.yaml
+v2              data: jeu de donnees v2
+
+PS> git checkout -q v1
+
+PS> python -m dvc checkout data/transactions.csv.dvc
+M       data\transactions.csv
+
+montant,anciennete,freq_24h,nuit,fraude
+493.42,4,3,0,0
+
+PS> git checkout -q master
+
+PS> python -m dvc checkout
+M       data\transactions.csv
+
+montant,anciennete,freq_24h,nuit,fraude
+641.45,4,3,0,0
