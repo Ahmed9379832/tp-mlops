@@ -1,0 +1,37 @@
+PS> max_depth: 12 -> 2, puis python pipeline.py
+preparation : 3750 lignes train / 1250 lignes test
+entrainement : modele ecrit dans models/model.pkl
+evaluation : {'f1': 0.2013, 'precision': 1.0, 'recall': 0.1119}
+🏃 View run preparer at: http://127.0.0.1:5000/#/experiments/2/runs/fb4307bf69644011b4bd9057da10f8da
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run entrainer at: http://127.0.0.1:5000/#/experiments/2/runs/a5da54506b9c45a6b49bbf174cf8849b
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run evaluer at: http://127.0.0.1:5000/#/experiments/2/runs/62eb19d2896542429e4597cb49de5254
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run pipeline at: http://127.0.0.1:5000/#/experiments/2/runs/c15f6e602787409daf635f8896b575e5
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+modele refuse : F1 0.2013 < seuil 0.82
+code de sortie : 1
+
+PS> python -m mlflow run . --env-manager local --experiment-name tp2-pipeline
+2026/12/23 11:29:21 INFO mlflow.projects.utils: === Created directory C:\Users\x1\AppData\Local\Temp\tmpvs7mf_g0 for downloading remote URIs passed to arguments of type 'path' ===
+2026/12/23 11:29:21 INFO mlflow.projects.backend.local: === Running command 'python pipeline.py' in run with ID 'f7fd9448322045aeb0af303f8aa576df' === 
+preparation : 3750 lignes train / 1250 lignes test
+entrainement : modele ecrit dans models/model.pkl
+evaluation : {'f1': 0.8636, 'precision': 0.8769, 'recall': 0.8507}
+Registered model 'fraude-tp2' already exists. Creating a new version of this model...
+2026/12/23 11:29:41 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: fraude-tp2, version 2
+Created version '2' of model 'fraude-tp2'.
+🏃 View run preparer at: http://127.0.0.1:5000/#/experiments/2/runs/fb63ab2572e54fb4a81e0d51864a9404
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run entrainer at: http://127.0.0.1:5000/#/experiments/2/runs/861d8a5d970c4ed0b7bf504fe6949039
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run evaluer at: http://127.0.0.1:5000/#/experiments/2/runs/82bddf03b1d1403abdf8778456a95064
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+modele accepte (F1 0.8636 >= 0.82) et enregistre
+🏃 View run pipeline at: http://127.0.0.1:5000/#/experiments/2/runs/f7fd9448322045aeb0af303f8aa576df
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+2026/12/23 11:29:41 INFO mlflow.projects: === Run (ID 'f7fd9448322045aeb0af303f8aa576df') succeeded ===
+🏃 View run pipeline at: http://127.0.0.1:5000/#/experiments/2/runs/f7fd9448322045aeb0af303f8aa576df
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+code de sortie : 0
