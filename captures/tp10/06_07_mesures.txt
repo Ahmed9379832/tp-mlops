@@ -1,0 +1,9 @@
+(adresse 127.0.0.1 : avec localhost, Windows essaie d'abord IPv6 et perd environ 2 s par connexion)
+etape 6 - charge une seule fois
+200 requetes, 1 clients : 33 req/s, mediane 31.7 ms, p95 44.1 ms
+etape 6 - recharge a chaque requete
+200 requetes, 1 clients : 11 req/s, mediane 88.2 ms, p95 112.7 ms
+etape 7 - 1 processus
+400 requetes, 20 clients : 39 req/s, mediane 507.5 ms, p95 638.7 ms
+etape 7 - 2 processus
+400 requetes, 20 clients : 65 req/s, mediane 300.6 ms, p95 511.3 ms

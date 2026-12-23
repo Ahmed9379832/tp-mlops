@@ -1,0 +1,24 @@
+(ports 8091 et 8092 au lieu de 8081 et 8082, occupes par Expo)
+$ python appel.py POST http://localhost:8092/v1/predict --cle $CLE
+200 OK
+{"fraude":true,"probabilite":0.6738,"version_modele":"1.0.0","id_requete":"adf4d4eb"}
+$ docker exec mauvais whoami
+root
+
+$ docker exec mauvais touch models/modele_pirate.pkl
+
+$ docker exec mauvais ls -l models
+total 7956
+-rwxr-xr-x 1 root root 8145241 Dec 22 23:39 model.pkl
+-rw-r--r-- 1 root root       0 Dec 23 00:07 modele_pirate.pkl
+
+$ docker exec securisee whoami
+app
+
+$ docker exec securisee touch models/modele_pirate.pkl
+touch: cannot touch 'models/modele_pirate.pkl': Permission denied
+
+$ docker exec securisee ls -l models
+total 7956
+-rwxr-xr-x 1 root root 8145241 Dec 22 23:39 model.pkl
+

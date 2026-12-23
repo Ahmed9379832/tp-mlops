@@ -1,0 +1,10 @@
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started parent process [8068]
+INFO:     Started server process [2156]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [18840]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:61630 - "GET /health HTTP/1.1" 200 OK
+2026-12-23 00:25:05,231 INFO prediction id=c8729857 version=1.0.0 proba=0.6738 duree_ms=113.6

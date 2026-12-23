@@ -1,0 +1,16 @@
+INFO:     Started server process [18788]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55284 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64557 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64560 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64563 - "GET /v1/model-info HTTP/1.1" 200 OK
+2026-12-22 23:42:47,388 INFO prediction id=2eb7a117 version=1.0.0 proba=0.6738 duree_ms=40.0
+INFO:     127.0.0.1:64566 - "POST /v1/predict HTTP/1.1" 200 OK
+2026-12-22 23:42:49,936 INFO prediction id=dc5566ff version=1.0.0 proba=0.8899 duree_ms=20.5
+INFO:     127.0.0.1:64570 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64573 - "POST /v1/predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:64576 - "POST /v1/predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:64579 - "GET /v1/predict HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:64582 - "POST /predict HTTP/1.1" 404 Not Found
