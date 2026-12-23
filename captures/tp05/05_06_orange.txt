@@ -1,0 +1,20 @@
+erreurs de lecture : []
+reglages : target 1 | methode 5 | arbres 100 | echantillon 75 True True
+
+=== apres amelioration (workflow tel qu'enregistre)
+modele                    CA     F1   Prec  Recall
+Logistic Regression    0.952  0.781  0.811  0.754
+kNN                    0.951  0.780  0.800  0.761
+Random Forest          0.963  0.833  0.858  0.810
+Gradient Boosting      0.965  0.837  0.883  0.796
+   matrice [[1093, 15], [29, 113]]
+Tree                   0.950  0.756  0.857  0.676
+
+=== avant amelioration (sans Preprocess, 10 arbres)
+modele                    CA     F1   Prec  Recall
+Logistic Regression    0.952  0.781  0.811  0.754
+kNN                    0.906  0.491  0.633  0.401
+Random Forest          0.958  0.813  0.831  0.796
+Gradient Boosting      0.965  0.837  0.883  0.796
+   matrice [[1093, 15], [29, 113]]
+Tree                   0.950  0.756  0.857  0.676
