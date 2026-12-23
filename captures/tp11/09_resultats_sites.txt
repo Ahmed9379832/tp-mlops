@@ -1,0 +1,31 @@
+flask 5001 1800 => Fraude probable : probabilite 0.6738
+flask 5001 -5 => Transaction normale : probabilite 0.0011
+flask 5001 abc => Tous les champs doivent etre des nombres.
+flask 5000 1800 => Fraude probable : probabilite 0.6738
+flask 5000 -5 => Valeur hors bornes : montant
+django 1800 30 4 true => Fraude probable : probabilite 0,6738 - modele 1.0.0, reference f205fa09
+django navigateur => Value must be greater than or equal to 0.01.
+django -5 30 4 true => Assurez-vous que cette valeur est supérieure ou égale à 0.01.
+django 250 84 1 false => Transaction normale : probabilite 0,0 - modele 1.0.0, reference 91a4cb85
+django 12000 2 15 true => Fraude probable : probabilite 1,0 - modele 1.0.0, reference 8875c9b7
+ | 
+DATE
+ | 
+MONTANT
+ | 
+ANCIENNETE
+ | 
+FREQ 24H
+ | 
+NUIT
+ | 
+PROBABILITE
+ | 
+FRAUDE
+ | 
+ID REQUETE
+
+ | 22 décembre 2026 23:46 | 12000,0 | 2 | 15 |  | 1,0 |  | 8875c9b7
+ | 22 décembre 2026 23:46 | 250,0 | 84 | 1 |  | 0,0 |  | 91a4cb85
+ | 22 décembre 2026 23:46 | 1800,0 | 30 | 4 |  | 0,6738 |  | f205fa09
+django, API arretee => Service de prediction indisponible, reessayez plus tard.

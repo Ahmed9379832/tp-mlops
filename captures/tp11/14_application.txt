@@ -1,0 +1,4 @@
+chargement: bouton Verifier visible = false
+14 benali => Fraude probable | Probabilite : 0.6738 | modele 1.0.0 - ref. 7294b3b7 (486 ms)
+14 moins5 => Donnees saisies invalides. (396 ms)
+   console: Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)

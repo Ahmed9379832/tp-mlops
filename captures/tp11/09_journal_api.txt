@@ -1,0 +1,24 @@
+INFO:     Loading environment from '.env'
+2026-12-22 23:46:04,515 INFO origines web autorisees (CORS) : ['http://localhost:8081', 'http://localhost:8082']
+INFO:     Started server process [21716]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52927 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52938 - "OPTIONS /v1/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54804 - "OPTIONS /v1/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54806 - "OPTIONS /v1/predict HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:54809 - "GET /health HTTP/1.1" 200 OK
+2026-12-22 23:46:29,575 INFO prediction id=9a2396a5 version=1.0.0 proba=0.6738 duree_ms=39.2
+INFO:     127.0.0.1:54812 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     192.168.0.105:54814 - "GET /health HTTP/1.1" 200 OK
+2026-12-22 23:46:30,204 INFO prediction id=de2fad15 version=1.0.0 proba=0.6738 duree_ms=28.7
+INFO:     127.0.0.1:54816 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54818 - "POST /v1/predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:54816 - "POST /v1/predict HTTP/1.1" 401 Unauthorized
+2026-12-22 23:46:41,272 INFO prediction id=f205fa09 version=1.0.0 proba=0.6738 duree_ms=23.1
+INFO:     127.0.0.1:54869 - "POST /v1/predict HTTP/1.1" 200 OK
+2026-12-22 23:46:44,011 INFO prediction id=91a4cb85 version=1.0.0 proba=0.0000 duree_ms=30.1
+INFO:     127.0.0.1:54871 - "POST /v1/predict HTTP/1.1" 200 OK
+2026-12-22 23:46:46,381 INFO prediction id=8875c9b7 version=1.0.0 proba=1.0000 duree_ms=20.5
+INFO:     127.0.0.1:54873 - "POST /v1/predict HTTP/1.1" 200 OK

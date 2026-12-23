@@ -1,0 +1,37 @@
+17_1 benali => Fraude probable | Probabilite : 0.6738 | modele 1.0.0 - ref. d1fb18bc (461 ms)
+17_2 moins5 => Donnees saisies invalides. (445 ms)
+   console: Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)
+django montant 1800 => Fraude probable : probabilite 0,6738 - modele 1.0.0, reference 35f62158
+--- journal du conteneur (etape 16)
+2026-12-23 00:07:47,976 INFO origines web autorisees (CORS) : ['http://localhost:8081', 'http://localhost:8082']
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2026-12-23 00:08:46,545 INFO prediction id=adab746c version=1.0.0 proba=0.6738 duree_ms=51.4
+INFO:     172.17.0.1:34100 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56162 - "OPTIONS /v1/predict HTTP/1.1" 200 OK
+2026-12-23 00:10:28,706 INFO prediction id=d1fb18bc version=1.0.0 proba=0.6738 duree_ms=37.3
+INFO:     172.17.0.1:56162 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56166 - "OPTIONS /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56166 - "POST /v1/predict HTTP/1.1" 422 Unprocessable Entity
+2026-12-23 00:10:33,814 INFO prediction id=35f62158 version=1.0.0 proba=0.6738 duree_ms=52.1
+INFO:     172.17.0.1:56174 - "POST /v1/predict HTTP/1.1" 200 OK
+django montant -5 => Assurez-vous que cette valeur est supérieure ou égale à 0.01.
+requetes POST au journal avant / apres le -5 de Django : 4 / 4
+17_3_mauvaise_cle benali => Application non autorisee. (386 ms)
+   console: Failed to load resource: the server responded with a status of 401 (Unauthorized)
+17_4_arrete benali => Pas de connexion au service. (384 ms)
+   console: Failed to load resource: net::ERR_CONNECTION_REFUSED
+django montant 1800 => Service de prediction indisponible, reessayez plus tard.
+export const API = { url: 'http://localhost:8998', cle: 'cle-app-mobile-tp11' };
+17_5_muette benali => Le service ne repond pas, reessayez. (8421 ms)
+17_6_sans_cors benali => Pas de connexion au service. (399 ms)
+   console: Access to fetch at 'http://localhost:8000/v1/predict' from origin 'http://localhost:8081' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested reso
+   console: Failed to load resource: net::ERR_FAILED
+2026-12-23 00:11:17,474 INFO origines web autorisees (CORS) : AUCUNE
+INFO:     172.17.0.1:35654 - "OPTIONS /v1/predict HTTP/1.1" 400 Bad Request
+--- retour a la normale
+17_retour benali => Fraude probable | Probabilite : 0.6738 | modele 1.0.0 - ref. 1aa1fa50 (589 ms)
+17_8 horsligne => Pas de connexion au service. (392 ms)
+   console: Failed to load resource: net::ERR_INTERNET_DISCONNECTED
