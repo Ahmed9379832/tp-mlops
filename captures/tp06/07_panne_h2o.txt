@@ -1,0 +1,16 @@
+=== plateforme H2O arretee puis relancee, service 8100 non relance
+--- port 8100 (H2O)
+code HTTP : 400
+BAD_REQUEST : Encountered an unexpected error while evaluating the model. Verify that the serialized input Dataframe is compatible with the model for inference.
+fin de la trace : H2OKeyNotFoundArgumentException:
+  Error: Object 'StackedEnsemble_AllModels_1_AutoML_2_20261105_183744' not found in function: predict for argument: model
+  Request: POST /4/Predictions/models/StackedEnsemble_AllModels_1_AutoML_2_20261105_183744/frames/Key_Frame__upload_a3d2f458db0b906bf730ab0c6e2d4ddc.hex
+
+--- port 8101
+{"predictions": [1]}
+code HTTP : 200
+
+=== service 8100 relance : le modele est recharge dans H2O
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 68.6 ms
+p95     277.4 ms

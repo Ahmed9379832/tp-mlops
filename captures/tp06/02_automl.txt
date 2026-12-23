@@ -1,0 +1,35 @@
+2026/12/23 11:30:02 INFO mlflow.agent.hint: Load the `instrumenting-with-mlflow-tracing` skill at C:\Users\x1\Desktop\MLOps\tp-mlops\.venv\Lib\site-packages\mlflow\assistant\skills\instrumenting-with-mlflow-tracing\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Checking whether there is an H2O instance running at http://127.0.0.1:54321. connected.
+Please download and install the latest version from: https://h2o-release.s3.amazonaws.com/h2o/latest_stable.html
+11:30:05.58: AutoML: XGBoost is not available; skipping it.
+███████████████████████████████████████████████████████████████| (done) 100%
+projet AutoML : AutoML_1_20261223_113005
+                                               model_id      auc  logloss
+   StackedEnsemble_AllModels_1_AutoML_1_20261223_113005 0.987008 0.092551
+StackedEnsemble_BestOfFamily_1_AutoML_1_20261223_113005 0.986746 0.093142
+                         GBM_1_AutoML_1_20261223_113005 0.985618 0.098490
+            GBM_grid_1_AutoML_1_20261223_113005_model_1 0.985053 0.104387
+            GBM_grid_1_AutoML_1_20261223_113005_model_2 0.984788 0.103303
+                         GBM_5_AutoML_1_20261223_113005 0.982345 0.111195
+                         GBM_2_AutoML_1_20261223_113005 0.981853 0.111569
+                         GBM_3_AutoML_1_20261223_113005 0.981419 0.114050
+███████████████████████████████████████████| (done) 100%
+modele retenu : StackedEnsemble_AllModels_1_AutoML_1_20261223_113005 | F1 test = 0.8623
+meilleur modele simple : GBM_1_AutoML_1_20261223_113005
+  variable  relative_importance  scaled_importance  percentage
+   montant           566.063721           1.000000    0.495334
+  freq_24h           225.891586           0.399057    0.197666
+anciennete           192.719742           0.340456    0.168639
+      nuit           158.117172           0.279328    0.138360
+apprentissage Confusion Matrix (Act/Pred) for max f1 @ threshold = 0.4148283521740891
+       0     1    Error    Rate
+0      3266  50   0.0151   (50.0/3316.0)
+1      24    410  0.0553   (24.0/434.0)
+Total  3290  460  0.0197   (74.0/3750.0)
+validation croisee Confusion Matrix (Act/Pred) for max f1 @ threshold = 0.4124963208365013
+       0     1    Error    Rate
+0      3238  78   0.0235   (78.0/3316.0)
+1      77    357  0.1774   (77.0/434.0)
+Total  3315  435  0.0413   (155.0/3750.0)
+Closing connection _sid_8325 at exit
+H2O session _sid_8325 closed.

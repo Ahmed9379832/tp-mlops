@@ -1,0 +1,39 @@
+=== serie 1
+PS> python src/client.py 8000
+reponse : 200 {'predictions': [1]}
+mediane 46.4 ms
+p95     71.0 ms
+PS> python src/client.py 8100
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 57.8 ms
+p95     70.2 ms
+PS> python src/client.py 8101
+reponse : 200 {'predictions': [1]}
+mediane 7.3 ms
+p95     8.0 ms
+=== serie 2
+PS> python src/client.py 8000
+reponse : 200 {'predictions': [1]}
+mediane 46.7 ms
+p95     58.0 ms
+PS> python src/client.py 8100
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 61.5 ms
+p95     71.2 ms
+PS> python src/client.py 8101
+reponse : 200 {'predictions': [1]}
+mediane 8.4 ms
+p95     9.1 ms
+=== serie 3
+PS> python src/client.py 8000
+reponse : 200 {'predictions': [1]}
+mediane 45.9 ms
+p95     53.4 ms
+PS> python src/client.py 8100
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+mediane 60.9 ms
+p95     77.0 ms
+PS> python src/client.py 8101
+reponse : 200 {'predictions': [1]}
+mediane 8.0 ms
+p95     9.1 ms
