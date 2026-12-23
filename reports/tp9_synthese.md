@@ -1,6 +1,6 @@
 # TP 9 — Docker et Kubernetes : compte rendu
 
-Auteurs : Ahmed Slimi et [binôme]. Dossier : `fraude-api/`. Sorties et captures : `captures/tp09/`.
+Auteur : Ahmed Slimi. Dossier : `fraude-api/`. Sorties et captures : `captures/tp09/`.
 
 > **Écart avec l'énoncé.** Mme Benali obtient **0,6738** et non 0,8899. Notre modèle est entraîné sur les données v2
 > du TP 4 (montants × 1,3). Avec 1 800 × 1,3 = 2 340 MAD, le conteneur répond exactement **0,8899**. Le point de contrôle

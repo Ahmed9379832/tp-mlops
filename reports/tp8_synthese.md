@@ -1,6 +1,6 @@
 # TP 8 — Techniques XAI : compte rendu
 
-Auteurs : Ahmed Slimi et [binôme]. Scripts : `src/`. Images : `reports/*.png`. Sorties : `captures/tp08/`.
+Auteur : Ahmed Slimi. Scripts : `src/`. Images : `reports/*.png`. Sorties : `captures/tp08/`.
 Fiche modèle : `MODEL_CARD.md`, journalisée dans MLflow (expérience `tp8-explicabilite`, run `xai-foret-v1`).
 
 > **Écart avec l'énoncé.** Mme Benali obtient **0,6738** et non 0,8899. Cause : notre jeu de données est la v2 du TP 4, où

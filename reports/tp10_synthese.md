@@ -1,6 +1,6 @@
 # TP 10 — API REST sécurisée : compte rendu
 
-Auteurs : Ahmed Slimi et [binôme]. Dossier : `tp10-api/`. Mesures et tableau de sécurité : `tp10-api/bilan-tp10.md`.
+Auteur : Ahmed Slimi. Dossier : `tp10-api/`. Mesures et tableau de sécurité : `tp10-api/bilan-tp10.md`.
 Sorties : `captures/tp10/`. Tests automatiques : 5 réussis sur 5.
 
 > Mme Benali obtient 0,6738 et non 0,8899 (données v2, montants × 1,3) ; 2 340 MAD redonne 0,8899. Le test

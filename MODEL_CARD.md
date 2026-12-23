@@ -28,4 +28,4 @@ Logistique + log(montant) : F1 0.8593. EBM : F1 0.8538.
 - Effet non monotone : sans contrainte, le risque appris peut remonter localement avec l'anciennete.
 - Aucune surveillance de la derive n'est en place ; seul le F1 est controle au reentrainement.
 ## Revue
-Auteurs : Ahmed Slimi et [binome] - revue prevue dans 6 mois.
+Auteur : Ahmed Slimi - revue prevue dans 6 mois.

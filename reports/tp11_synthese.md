@@ -1,6 +1,6 @@
 # TP 11 — Applications web et mobile : compte rendu
 
-Auteurs : Ahmed Slimi et [binôme]. Dossier : `tp11-projet/`. Parcours mobile : **React Native (Expo)**.
+Auteur : Ahmed Slimi. Dossier : `tp11-projet/`. Parcours mobile : **React Native (Expo)**.
 Contrat, plan de tests et trace : `tp11-projet/bilan-tp11.md`. Captures : `captures/tp11/`.
 
 > Mme Benali obtient 0,6738 et non 0,8899 (données v2, montants × 1,3 ; explication dans le README du projet).
