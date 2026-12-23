@@ -1,0 +1,35 @@
+transactions.csv -> [('montant', 'ContinuousVariable'), ('anciennete', 'ContinuousVariable'), ('freq_24h', 'ContinuousVariable'), ('nuit', 'DiscreteVariable'), ('fraude', 'DiscreteVariable')]
+benali.csv -> [('montant', 'ContinuousVariable'), ('anciennete', 'ContinuousVariable'), ('freq_24h', 'ContinuousVariable'), ('nuit', 'DiscreteVariable')]
+message Explain Model : ['Data has been sampled.']
+message ICE : ['Data has been sampled.']
+variable cible : fraude ('0', '1')
+apprentissage 3750 lignes ; reste 1250 lignes ; arbres 100
+Explain Prediction (Mme Benali), classe cible 1
+prediction 0.7783 ; valeur de base 0.1072
+  montant      +0.2508
+  nuit=1       +0.1601
+  nuit=0       +0.1289
+  anciennete   +0.1149
+  freq_24h     +0.0163
+  total nuit   +0.2890
+  base + contributions = 0.7783
+  verification : montant 2340 (= 1800 x 1,3) -> 0.9148
+Feature Importance (baisse de AUC, 5 permutations)
+  montant      0.2752
+  nuit         0.0942
+  freq_24h     0.0828
+  anciennete   0.0582
+ICE, courbe moyenne, classe 1, variable montant
+        36.8 -> 0.010
+       171.4 -> 0.010
+       267.0 -> 0.012
+       364.7 -> 0.022
+       442.1 -> 0.027
+       568.3 -> 0.044
+       758.9 -> 0.067
+      1024.0 -> 0.108
+      1357.7 -> 0.155
+      2061.4 -> 0.287
+      3262.4 -> 0.419
+     20489.8 -> 0.821
+workflow enregistre : workflows/explication-tp8.ows

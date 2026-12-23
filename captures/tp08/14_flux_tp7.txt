@@ -1,0 +1,19 @@
+23:35:31.813 | INFO    | Flow run 'sociable-raptor' - Beginning flow run 'sociable-raptor' for flow 'reentrainement-fraude'
+23:35:31.837 | INFO    | Flow run 'sociable-raptor' - View at http://127.0.0.1:4200/runs/flow-run/b65b42f2-bc65-4976-b84c-194f6aefaab2
+23:35:40.951 | INFO    | Task run 'rejouer_pipeline-958' - 'data\transactions.csv.dvc' didn't change, skipping
+Stage 'preparer' didn't change, skipping
+Stage 'entrainer' didn't change, skipping
+Stage 'evaluer' didn't change, skipping
+Data and pipelines are up to date.
+
+23:35:40.963 | INFO    | Task run 'rejouer_pipeline-958' - Finished in state Completed()
+23:35:40.991 | INFO    | Task run 'lire_metriques-922' - Finished in state Completed()
+23:35:41.030 | INFO    | Task run 'valider-554' - F1 0.8636 >= 0.82 : modele accepte
+23:35:41.039 | INFO    | Task run 'valider-554' - Finished in state Completed()
+23:35:44.469 | INFO    | Task run 'expliquer-651' - Finished in state Completed()
+23:35:44.490 | INFO    | Task run 'controler-f44' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264, nuit 0.194
+23:35:44.494 | INFO    | Task run 'controler-f44' - explications plausibles : montant en tete (44%)
+23:35:44.503 | INFO    | Task run 'controler-f44' - Finished in state Completed()
+23:35:44.514 | INFO    | Task run 'notifier-6e7' - NOTIFICATION equipe : nouveau modele F1=0.8636
+23:35:44.524 | INFO    | Task run 'notifier-6e7' - Finished in state Completed()
+23:35:45.572 | INFO    | Flow run 'sociable-raptor' - Finished in state Completed()

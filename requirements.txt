@@ -17,3 +17,14 @@ flask-cors==6.0.5
 flaml==2.7.0
 lightgbm==4.7.0
 sqlalchemy>=2.0,<2.1
+# TP 8 : explicabilite et equite
+shap==0.54.1
+lime==0.2.0.1
+interpret==0.7.8
+fairlearn==0.15.0
+# TP 10 et 11 : API securisee, tests et sites web
+pytest==9.2.0
+httpx2==2.18.1
+trustme==1.2.1
+python-dotenv==1.2.4
+django==6.1.4

@@ -1,0 +1,7 @@
+23:34:25.270 | INFO    | Flow run 'great-bumblebee' - Beginning flow run 'great-bumblebee' for flow 'controle-explicabilite'
+23:34:25.293 | INFO    | Flow run 'great-bumblebee' - View at http://127.0.0.1:4200/runs/flow-run/c3e84926-7750-471a-9b3b-9f653dc9d8ff
+23:34:43.770 | INFO    | Task run 'expliquer-0ca' - Finished in state Completed()
+23:34:43.804 | INFO    | Task run 'controler-878' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264, nuit 0.194
+23:34:43.815 | INFO    | Task run 'controler-878' - explications plausibles : montant en tete (44%)
+23:34:43.880 | INFO    | Task run 'controler-878' - Finished in state Completed()
+23:34:44.929 | INFO    | Flow run 'great-bumblebee' - Finished in state Completed()
