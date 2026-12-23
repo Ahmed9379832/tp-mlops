@@ -1,0 +1,41 @@
+$ kubectl apply -f k8s/
+deployment.apps/fraude-api created
+service/fraude-api created
+
+$ kubectl get pods
+NAME                          READY   STATUS              RESTARTS   AGE
+fraude-api-7b597b698c-9h2sx   0/1     ContainerCreating   0          1s
+fraude-api-7b597b698c-bdhpb   0/1     ContainerCreating   0          1s
+
+$ kubectl rollout status deployment/fraude-api --timeout=120s
+Waiting for deployment "fraude-api" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "fraude-api" rollout to finish: 1 of 2 updated replicas are available...
+deployment "fraude-api" successfully rolled out
+
+$ kubectl get deployments,services,pods
+NAME                         READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/fraude-api   2/2     2            2           13s
+
+NAME                 TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)   AGE
+service/fraude-api   ClusterIP   10.96.86.229   <none>        80/TCP    13s
+service/kubernetes   ClusterIP   10.96.0.1      <none>        443/TCP   9m53s
+
+NAME                              READY   STATUS    RESTARTS   AGE
+pod/fraude-api-7b597b698c-9h2sx   1/1     Running   0          13s
+pod/fraude-api-7b597b698c-bdhpb   1/1     Running   0          13s
+
+Events:
+  Type     Reason     Age                From               Message
+  ----     ------     ----               ----               -------
+  Normal   Scheduled  13s                default-scheduler  Successfully assigned default/fraude-api-7b597b698c-9h2sx to tp-mlops-control-plane
+  Normal   Pulled     11s                kubelet            spec.containers{api}: Container image "fraude-api:1.0" already present on machine and can be accessed by the pod
+  Normal   Created    11s                kubelet            spec.containers{api}: Container created
+  Normal   Started    11s                kubelet            spec.containers{api}: Container started
+  Warning  Unhealthy  10s (x2 over 11s)  kubelet            spec.containers{api}: Readiness probe failed: Get "http://10.244.0.6:8000/health": dial tcp 10.244.0.6:8000: connect: connection refused
+$ kubectl logs pod/fraude-api-7b597b698c-9h2sx --tail=8
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     10.244.0.1:51888 - "GET /health HTTP/1.1" 200 OK
+

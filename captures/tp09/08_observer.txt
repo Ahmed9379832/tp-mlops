@@ -1,0 +1,131 @@
+$ docker logs fraude
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.17.0.1:60350 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60364 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60370 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60382 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60392 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60398 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60408 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60410 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60426 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34008 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34014 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34020 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34036 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34038 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34052 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34068 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34070 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34084 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34090 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34104 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34116 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34122 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34134 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34140 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34144 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34154 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41652 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41654 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41662 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41676 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41690 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41696 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41712 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41722 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41726 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41742 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41744 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41748 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41754 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41758 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41774 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41786 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41656 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41658 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41664 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41674 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41682 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41698 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41714 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41724 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41728 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41746 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41750 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41760 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41762 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41776 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41788 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41802 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36912 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36926 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36928 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36930 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36932 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36940 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36954 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36964 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36968 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36976 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36990 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36998 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:37012 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:37014 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:37020 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:37026 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33392 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33400 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33412 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33426 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33432 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33438 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33454 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33464 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33468 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33478 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33492 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33502 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33518 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33528 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33532 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33546 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33248 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33256 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33272 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33288 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33298 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33300 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:33310 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33310 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33310 - "POST /predict HTTP/1.1" 200 OK
+
+$ docker exec fraude python -c import sklearn; print(sklearn.__version__)
+1.9.1
+
+$ docker exec fraude ls /app /app/models
+/app:
+api
+models
+requirements.txt
+
+/app/models:
+model.pkl
+
+$ docker stats --no-stream fraude
+CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+4d278635a980   fraude    0.18%     139.8MiB / 7.623GiB   1.79%     58.1kB / 53.9kB   5.54MB / 1.54MB   16
+
+$ docker stop fraude
+fraude
+
+$ docker ps -a --filter name=fraude
+CONTAINER ID   IMAGE            COMMAND                  CREATED              STATUS                              PORTS     NAMES
+4d278635a980   fraude-api:1.0   "uvicorn api.main:ap…"   About a minute ago   Exited (0) Less than a second ago             fraude
+
+$ docker rm fraude
+fraude
+

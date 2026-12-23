@@ -1,0 +1,22 @@
+00:04:10 {'v1.0': 23} pods: 2 erreurs: 0
+00:04:12 {'v1.0': 28} pods: 2 erreurs: 0
+00:04:14 {'v1.0': 26} pods: 2 erreurs: 0
+00:04:16 {'v1.0': 26} pods: 2 erreurs: 0
+00:04:18 {'v1.0': 24} pods: 2 erreurs: 0
+00:04:20 {'v1.0': 24} pods: 2 erreurs: 0
+00:04:22 {'v1.0': 24} pods: 2 erreurs: 0
+00:04:24 {'v1.0': 24} pods: 2 erreurs: 0
+00:04:26 {'v1.0': 19} pods: 2 erreurs: 0
+00:04:28 {'v1.0': 15, 'v2.0': 6} pods: 3 erreurs: 0
+00:04:30 {'v1.0': 9, 'v2.0': 14} pods: 2 erreurs: 0
+00:04:33 {'v2.0': 16, 'v1.0': 8} pods: 2 erreurs: 0
+00:04:35 {'v2.0': 6, 'v1.0': 12} pods: 2 erreurs: 0
+00:04:37 {'v2.0': 12, 'v1.0': 14} pods: 2 erreurs: 0
+00:04:39 {'v2.0': 12, 'v1.0': 11} pods: 3 erreurs: 0
+00:04:41 {'v2.0': 26, 'v1.0': 1} pods: 3 erreurs: 0
+00:04:43 {'v2.0': 28} pods: 2 erreurs: 0
+00:04:45 {'v2.0': 24} pods: 2 erreurs: 0
+00:04:47 {'v2.0': 26} pods: 2 erreurs: 0
+00:04:49 {'v2.0': 23} pods: 2 erreurs: 0
+reponses par pod : {'fraude-api-7b597b698c-lrndg': 120, 'fraude-api-7b597b698c-2h2zs': 168, 'fraude-api-5646748c6d-tthx7': 131, 'fraude-api-5646748c6d-z6qc5': 62}
+pod "client" deleted from default namespace

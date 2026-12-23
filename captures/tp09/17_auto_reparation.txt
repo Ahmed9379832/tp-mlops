@@ -1,0 +1,32 @@
+### avant
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS   AGE
+fraude-api-7b597b698c-9h2sx   1/1     Running   0          70s
+fraude-api-7b597b698c-bdhpb   1/1     Running   0          70s
+fraude-api-7b597b698c-dxz84   1/1     Running   0          21s
+fraude-api-7b597b698c-vjp4j   1/1     Running   0          21s
+
+$ kubectl delete pod/fraude-api-7b597b698c-9h2sx
+pod "fraude-api-7b597b698c-9h2sx" deleted from default namespace
+
+### juste apres
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS   AGE
+fraude-api-7b597b698c-9dhpw   0/1     Running   0          7s
+fraude-api-7b597b698c-bdhpb   1/1     Running   0          78s
+fraude-api-7b597b698c-dxz84   1/1     Running   0          29s
+fraude-api-7b597b698c-vjp4j   1/1     Running   0          29s
+
+Waiting for deployment "fraude-api" rollout to finish: 3 of 4 updated replicas are available...
+deployment "fraude-api" successfully rolled out
+### quelques secondes plus tard
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS   AGE
+fraude-api-7b597b698c-9dhpw   1/1     Running   0          11s
+fraude-api-7b597b698c-bdhpb   1/1     Running   0          82s
+fraude-api-7b597b698c-dxz84   1/1     Running   0          33s
+fraude-api-7b597b698c-vjp4j   1/1     Running   0          33s
+
+$ kubectl scale deployment fraude-api --replicas=2
+deployment.apps/fraude-api scaled
+

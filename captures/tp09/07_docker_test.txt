@@ -1,0 +1,15 @@
+$ docker run -d --name fraude -p 8000:8000 fraude-api:1.0
+4d278635a9807f75ff6c61d1d32441de4c4fa2d2f1e1a902477d93c91495de44
+
+$ docker ps --filter name=fraude
+CONTAINER ID   IMAGE            COMMAND                  CREATED              STATUS              PORTS                                         NAMES
+4d278635a980   fraude-api:1.0   "uvicorn api.main:ap…"   About a minute ago   Up About a minute   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp   fraude
+
+$ curl -s http://localhost:8000/health
+{"statut":"ok","version":"1.0","hote":"4d278635a980"}
+$ POST http://localhost:8000/predict {"montant": 1800, "anciennete": 30, "freq_24h": 4, "nuit": 1}
+{"fraude":true,"probabilite":0.6738,"version":"1.0","hote":"4d278635a980"}  [HTTP 200]
+$ POST http://localhost:8000/predict {"montant": 2340, "anciennete": 30, "freq_24h": 4, "nuit": 1}
+{"fraude":true,"probabilite":0.8899,"version":"1.0","hote":"4d278635a980"}  [HTTP 200]
+$ POST http://localhost:8000/predict {"montant": 1800, "anciennete": 30, "freq_24h": 4}
+{"detail":[{"type":"missing","loc":["body","nuit"],"msg":"Field required","input":{"montant":1800,"anciennete":30,"freq_24h":4}}]}  [HTTP 422]

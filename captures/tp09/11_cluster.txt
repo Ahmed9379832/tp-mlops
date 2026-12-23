@@ -1,0 +1,7 @@
+$ kubectl get nodes
+NAME                     STATUS   ROLES           AGE     VERSION
+tp-mlops-control-plane   Ready    control-plane   7m22s   v1.37.0
+
+$ /c/Users/x1/AppData/Local/Microsoft/WinGet/Packages/Kubernetes.kind_Microsoft.Winget.Source_8wekyb3d8bbwe/kind.exe load docker-image fraude-api:1.0 --name tp-mlops
+Image: "fraude-api:1.0" with ID "sha256:4f2e1a426680877ead124624f333a17043ab347def4c93206eae92b25b5c4329" not yet present on node "tp-mlops-control-plane", loading...
+

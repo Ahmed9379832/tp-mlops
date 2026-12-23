@@ -1,0 +1,42 @@
+$ kubectl set image deployment/fraude-api api=fraude-api:2.1
+deployment.apps/fraude-api image updated
+
+$ kubectl rollout status deployment/fraude-api --timeout=40s
+Waiting for deployment "fraude-api" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS      AGE
+client                        1/1     Running   0             47s
+fraude-api-5646748c6d-tthx7   1/1     Running   0             83s
+fraude-api-5646748c6d-z6qc5   1/1     Running   0             71s
+fraude-api-5d84bf5589-cplz9   0/1     Error     2 (33s ago)   41s
+
+$ kubectl logs fraude-api-5d84bf5589-cplz9
+  File "/usr/local/lib/python3.12/site-packages/joblib/numpy_pickle.py", line 741, in load
+    with open(filename, "rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'models/modele.pkl'
+
+$ kubectl rollout undo deployment/fraude-api
+Warning: resource deployments/fraude-api was previously managed with 'kubectl apply'. Rolling back will not update the kubectl.kubernetes.io/last-applied-configuration annotation, which may cause unexpected behavior on future 'kubectl apply' operations. Consider using 'kubectl apply' with your previous configuration file instead.
+deployment.apps/fraude-api rolled back
+
+$ kubectl rollout status deployment/fraude-api --timeout=60s
+deployment "fraude-api" successfully rolled out
+
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS      AGE
+client                        1/1     Running   0             48s
+fraude-api-5646748c6d-tthx7   1/1     Running   0             84s
+fraude-api-5646748c6d-z6qc5   1/1     Running   0             72s
+fraude-api-5d84bf5589-cplz9   0/1     Error     2 (34s ago)   42s
+
+$ kubectl rollout history deployment/fraude-api
+deployment.apps/fraude-api 
+REVISION  CHANGE-CAUSE
+1         <none>
+3         <none>
+4         <none>
+
+

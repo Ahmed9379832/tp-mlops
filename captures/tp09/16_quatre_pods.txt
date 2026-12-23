@@ -1,0 +1,27 @@
+$ kubectl scale deployment fraude-api --replicas=4
+deployment.apps/fraude-api scaled
+
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS   AGE
+fraude-api-7b597b698c-9h2sx   1/1     Running   0          52s
+fraude-api-7b597b698c-bdhpb   1/1     Running   0          52s
+fraude-api-7b597b698c-dxz84   0/1     Running   0          3s
+fraude-api-7b597b698c-vjp4j   0/1     Running   0          3s
+
+Waiting for deployment "fraude-api" rollout to finish: 2 of 4 updated replicas are available...
+Waiting for deployment "fraude-api" rollout to finish: 3 of 4 updated replicas are available...
+deployment "fraude-api" successfully rolled out
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS   AGE
+fraude-api-7b597b698c-9h2sx   1/1     Running   0          61s
+fraude-api-7b597b698c-bdhpb   1/1     Running   0          61s
+fraude-api-7b597b698c-dxz84   1/1     Running   0          12s
+fraude-api-7b597b698c-vjp4j   1/1     Running   0          12s
+
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+23:56:37 {'v1.0': 21} pods: 4 erreurs: 0
+23:56:39 {'v1.0': 25} pods: 4 erreurs: 0
+23:56:41 {'v1.0': 27} pods: 4 erreurs: 0
+reponses par pod : {'fraude-api-7b597b698c-dxz84': 24, 'fraude-api-7b597b698c-vjp4j': 19, 'fraude-api-7b597b698c-9h2sx': 18, 'fraude-api-7b597b698c-bdhpb': 12}
+pod "client" deleted from default namespace
