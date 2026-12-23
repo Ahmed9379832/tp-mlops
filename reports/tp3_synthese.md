@@ -19,6 +19,9 @@ nouveau le 23/12/2026 à partir de ces mêmes exécutions, avec les scripts du d
 > **À savoir.** Les modèles ont été créés avec Python 3.14 sur un autre poste et rechargés ici avec Python 3.12. MLflow
 > affiche un avertissement de versions, mais les prédictions sont correctes.
 
+> **Numéro de commit.** Les captures et les tags MLflow indiquent le commit `e7af81b`. L'adresse e-mail des premiers commits a
+> été corrigée le 23/12/2026, ce qui a changé leur numéro : ce commit s'appelle maintenant `91c0a83`. Son contenu est le même.
+
 ## Réponses aux questions
 
 **1. Trois éléments du dossier du modèle.** `MLmodel` : la fiche du modèle (format, signature, identifiant de l'exécution).
